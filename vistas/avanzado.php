@@ -1,8 +1,6 @@
 <?php
-// Instanciar la clase CalculadoraAvanzada
 $calculadoraAvanzada = new CalculadoraAvanzada();
 
-// Variables para almacenar los valores y el resultado
 $operacion = '';
 $a = '';
 $b = '';
@@ -12,7 +10,6 @@ $base = '';
 $exponente = '';
 $resultado = '';
 
-// Procesar el formulario cuando se envía
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['calcular_avanzado'])) {
     $operacion = isset($_POST['operacion']) ? $_POST['operacion'] : '';
     

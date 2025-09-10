@@ -1,8 +1,6 @@
 <?php
-// Instanciar la clase CalculadoraAreas
 $calculadoraAreas = new CalculadoraAreas();
 
-// Variables para almacenar los valores y el resultado
 $figura = '';
 $lado = '';
 $base = '';
@@ -10,7 +8,6 @@ $altura = '';
 $radio = '';
 $resultado = '';
 
-// Procesar el formulario cuando se envía
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['calcular_area'])) {
     $figura = isset($_POST['figura']) ? $_POST['figura'] : '';
     

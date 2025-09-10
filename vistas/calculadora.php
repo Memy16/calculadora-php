@@ -1,14 +1,11 @@
 <?php
-// Clase Calculadora
 $calculadora = new Calculadora();
 
-// Variables para almacenar los valores y el resultado
 $num1 = '';
 $num2 = '';
 $operacion = '';
 $resultado = '';
 
-// Procesar el formulario cuando se envía
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['calcular'])) {
     $num1 = isset($_POST['num1']) ? floatval($_POST['num1']) : 0;
     $num2 = isset($_POST['num2']) ? floatval($_POST['num2']) : 0;

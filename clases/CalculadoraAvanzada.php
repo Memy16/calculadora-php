@@ -1,5 +1,4 @@
 <?php
-// Clase para realizar cálculos avanzados
 class CalculadoraAvanzada {
     /**
      * Calcula las raíces de una ecuación cuadrática (fórmula de Bhaskara)

@@ -1,5 +1,4 @@
-<?php
-// Clase para calcular áreas 
+<?php 
 
 class CalculadoraAreas {
     /**

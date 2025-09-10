@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Calculadora Web</title>
+    <title>Calculadora</title>
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
     <div class="container">
-        <h1>Calculadora Web</h1>
+        <h1>Calculadora</h1>
         
         <nav>
             <ul>
@@ -20,12 +20,10 @@
         
         <div class="content">
             <?php
-            // Incluir las clases
             require_once 'clases/Calculadora.php';
             require_once 'clases/CalculadoraAreas.php';
             require_once 'clases/CalculadoraAvanzada.php';
             
-            // Determinar qué sección mostrar
             $seccion = isset($_GET['seccion']) ? $_GET['seccion'] : 'calculadora';
             
             switch ($seccion) {

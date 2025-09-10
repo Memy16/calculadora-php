@@ -1,5 +1,4 @@
 <?php
-// Clase para realizar operaciones básicas de calculadora
 class Calculadora {
     /**
      * Suma de dos números

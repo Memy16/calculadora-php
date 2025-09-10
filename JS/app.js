@@ -1,13 +1,11 @@
 function mostrarCampos() {
         const figura = document.getElementById('figura').value;
         
-        // Ocultar los campos
         document.getElementById('campo-lado').style.display = 'none';
         document.getElementById('campo-base').style.display = 'none';
         document.getElementById('campo-altura').style.display = 'none';
         document.getElementById('campo-radio').style.display = 'none';
         
-        // Mostrar campos según la figura seleccionada
         switch (figura) {
             case 'cuadrado':
                 document.getElementById('campo-lado').style.display = 'block';
@@ -30,7 +28,6 @@ function mostrarCampos() {
         document.getElementById('campos-raiz').style.display = 'none';
         document.getElementById('campos-potencia').style.display = 'none';
         
-        // Mostrar campos según la operación seleccionada
         switch (operacion) {
             case 'ecuacion':
                 document.getElementById('campos-ecuacion').style.display = 'block';

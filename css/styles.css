@@ -144,6 +144,12 @@ button:hover {
     color: var(--color-texto);
 }
 
+option {
+    background-color: #f4daa0;
+    color: var(--color-principal);
+    font-weight: bold;
+}
+
 @media (max-width: 600px) {
     nav ul {
         flex-direction: column;
